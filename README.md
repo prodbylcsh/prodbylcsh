@@ -39,7 +39,7 @@ How I work: analytical, detail-oriented, and focused on clean code the next deve
 ## Recently pushed
 
 <!-- RECENT:START -->
-- [etf-landing-page](https://github.com/prodbylcsh/etf-landing-page) · <sub>01 Jan 2027</sub>
+- [etf-landing-page](https://github.com/prodbylcsh/etf-landing-page) · <sub>02 Jan 2027</sub>
 - [CV-Builder](https://github.com/prodbylcsh/CV-Builder) · <sub>22 Nov 2026</sub>
 - [Todo-List-The-Odin-Project](https://github.com/prodbylcsh/Todo-List-The-Odin-Project) – Todo List assignment from The Odin Project · <sub>31 Aug 2026</sub>
 - [Restaurant-Page-The-Odin-Project](https://github.com/prodbylcsh/Restaurant-Page-The-Odin-Project) · <sub>12 Aug 2026</sub>
